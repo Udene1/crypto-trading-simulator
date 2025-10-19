@@ -1,0 +1,99 @@
+# .gitignore for Crypto Order Block Trading Bot
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Config & Secrets (IMPORTANT!)
+config.yaml
+*.env
+.env
+secrets.yaml
+api_keys.txt
+*.key
+
+# Trading Data & Logs
+*.log
+*.csv
+backtest_results/
+optimization_results/
+trades.csv
+*.db
+*.sqlite
+
+# Generated Files
+sample_eth_data.csv
+optimization_results.csv
+trade_log.txt
+trade_analysis.txt
+
+# Charts & Screenshots
+*.png
+*.jpg
+*.jpeg
+screenshots/
+charts/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.cache
+
+# Documentation Build
+docs/_build/
+site/
+
+# OS
+Thumbs.db
+.DS_Store
+*.bak
+*.tmp
+
+# Binance API specific
+.binance/
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Compiled files
+*.pyc
+*.pyo
